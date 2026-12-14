@@ -1,0 +1,5 @@
+org/alixar/daw2/plataforma_de_cine/repositories/EncargadoRepository.class
+org/alixar/daw2/plataforma_de_cine/controllers/HolaController.class
+org/alixar/daw2/plataforma_de_cine/PlataformaDeCineApplication.class
+org/alixar/daw2/plataforma_de_cine/config/DotenvConfig.class
+org/alixar/daw2/plataforma_de_cine/entities/Encargado.class
